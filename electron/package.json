@@ -1,0 +1,16 @@
+{
+  "name": "qa-website-desktop",
+  "version": "1.0.0",
+  "description": "QA Website Desktop Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron ."
+  },
+  "keywords": ["electron", "desktop", "qa-website"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

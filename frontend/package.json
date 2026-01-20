@@ -1,0 +1,27 @@
+{
+  "name": "qa-website",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "TURBOPACK=0 npx next dev",
+    "build": "npx next build",
+    "start": "npx next start"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "mongoose": "^8.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.6.0",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^4.12.0",
+    "groq-sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+}
+

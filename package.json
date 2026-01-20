@@ -1,0 +1,16 @@
+{
+  "name": "qa-website-v2",
+  "version": "1.0.0",
+  "description": "Question & Answer Website - Unified Frontend + Backend",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "start": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../electron && npm install",
+    "app": "bash launch-app.sh",
+    "desktop": "bash launch-app.sh"
+  },
+  "keywords": ["qa", "question-answer", "admin-panel", "desktop-app"],
+  "author": "",
+  "license": "ISC"
+}

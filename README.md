@@ -156,3 +156,4 @@ QAWEBSITEV2/
 - All chat messages are deleted when a ticket is closed
 - Questions and answers can only be deleted by admins/developers
 
+# qaweb

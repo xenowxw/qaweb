@@ -24,6 +24,8 @@ __pycache__/
 /.turbo
 /.vercel
 coverage/
+**/node_modules*/
+node_modules*/
 /.firebase
 desktop.ini
 Thumbs.dbnode_modules/
